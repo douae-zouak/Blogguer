@@ -1,0 +1,15 @@
+# Node / Angular
+node_modules/
+dist/
+
+# Spring Boot / Maven
+target/
+backend/.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
